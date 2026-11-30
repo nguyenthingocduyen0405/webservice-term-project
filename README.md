@@ -148,7 +148,7 @@ npm run build            # dist/ 생성
 | `TOKEN_TTL` | 토큰 유효 시간(초). 기본 3600 |
 | `CORS_ORIGIN` | 허용할 프론트엔드 출처. 쉼표로 여러 개 |
 | `SEED_PASSWORD` | 예시 계정 비밀번호 (db:reset 전용) |
-| `SEED_SHIFT_DAYS` | 예시 모임의 모임·마감 시각을 N일 뒤로 미룸 (기본 0, 배포본 40)
+| `SEED_SHIFT_DAYS` | 예시 모임의 모임·마감 시각을 N일 뒤로 미룸 (기본 0, 배포본 40) |
 | `FAULT_INJECT` | **테스트 전용.** `approve_after_update` 로 두면 승인 저장 직후 강제 실패 |
 
 ### frontend/.env
