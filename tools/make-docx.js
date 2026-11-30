@@ -61,6 +61,13 @@ const para = (text, opts = {}) =>
 
 // ── 블록별 렌더링 ────────────────────────────────────────────────
 
+/** PNG 머리에서 원본 크기를 읽어, 가로 폭에 맞춘 비율 그대로의 크기를 돌려줍니다. */
+function pngSize(file, width) {
+  const buf = fs.readFileSync(file);
+  const w = buf.readUInt32BE(16), h = buf.readUInt32BE(20);
+  return { width, height: Math.round((width * h) / w) };
+}
+
 const render = {
   h1: (b) => [new Paragraph({
     heading: HeadingLevel.HEADING_1,
@@ -166,7 +173,7 @@ const render = {
       children: [new ImageRun({
         data: fs.readFileSync(path.join(EV, b.file)),
         type: "png",
-        transformation: { width: 624, height: 439 },
+        transformation: pngSize(path.join(EV, b.file), 624),
       })],
       spacing: { before: 180, after: 70 },
       alignment: AlignmentType.CENTER,

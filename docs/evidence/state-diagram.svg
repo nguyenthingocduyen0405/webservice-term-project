@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="470" viewBox="0 0 1180 470" font-family='"Malgun Gothic", "맑은 고딕", sans-serif'>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20" y="32" font-size="18" font-weight="700">모임 (meetings.status)</text>
+<rect x="20" y="70" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="105" y="95" text-anchor="middle" font-size="16" font-weight="700">OPEN</text>
+<text x="105" y="115" text-anchor="middle" font-size="13">모집중</text>
+<rect x="330" y="70" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="415" y="95" text-anchor="middle" font-size="16" font-weight="700">CLOSED</text>
+<text x="415" y="115" text-anchor="middle" font-size="13">마감</text>
+<rect x="330" y="330" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="415" y="355" text-anchor="middle" font-size="16" font-weight="700">COMPLETED</text>
+<text x="415" y="375" text-anchor="middle" font-size="13">완료</text>
+<rect x="20" y="330" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="105" y="355" text-anchor="middle" font-size="16" font-weight="700">CANCELED</text>
+<text x="105" y="375" text-anchor="middle" font-size="13">취소</text>
+<path d="M 190 99 H 326" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="265" y="56" font-size="12.5" text-anchor="middle">주최자 조기 마감</text><text x="265" y="72" font-size="12.5" text-anchor="middle">또는 정원 충족(자동)</text>
+<path d="M 415 128 V 326" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="423" y="220" font-size="12.5" text-anchor="start">주최자 완료 처리</text>
+<path d="M 105 128 V 326" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="113" y="190" font-size="12.5" text-anchor="start">주최자·관리자 취소</text>
+<path d="M 345 128 L 180 326" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="262" y="275" font-size="12.5" text-anchor="start">주최자·관리자 취소</text>
+<text x="20" y="420" font-size="12.5">취소되면 대기 중 신청은 같은 트랜잭션에서 REJECTED 처리</text>
+<line x1="590" y1="20" x2="590" y2="420" stroke="#999" stroke-dasharray="4 4"/>
+<text x="620" y="32" font-size="18" font-weight="700">참가 신청 (applications.status)</text>
+<rect x="620" y="190" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="705" y="215" text-anchor="middle" font-size="16" font-weight="700">PENDING</text>
+<text x="705" y="235" text-anchor="middle" font-size="13">승인 대기</text>
+<rect x="980" y="70" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="1065" y="95" text-anchor="middle" font-size="16" font-weight="700">APPROVED</text>
+<text x="1065" y="115" text-anchor="middle" font-size="13">참가 승인</text>
+<rect x="980" y="190" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="1065" y="215" text-anchor="middle" font-size="16" font-weight="700">REJECTED</text>
+<text x="1065" y="235" text-anchor="middle" font-size="13">거절</text>
+<rect x="980" y="310" width="170" height="58" rx="10" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="1065" y="335" text-anchor="middle" font-size="16" font-weight="700">CANCELED</text>
+<text x="1065" y="355" text-anchor="middle" font-size="13">취소</text>
+<path d="M 790 205 L 976 110" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="870" y="70" font-size="12.5" text-anchor="middle">주최자 승인</text><text x="870" y="86" font-size="12.5" text-anchor="middle">(정원 미만, 모임 OPEN/CLOSED)</text>
+<path d="M 790 219 H 976" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="885" y="212" font-size="12.5" text-anchor="middle">주최자 거절</text>
+<path d="M 790 233 L 976 328" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/><text x="860" y="330" font-size="12.5" text-anchor="middle">신청자 본인 취소</text>
+<text x="620" y="126" font-size="12.5">로그인 학생이 신청</text>
+<text x="620" y="142" font-size="12.5">(마감 전, 본인 모임 아님, 1회)</text>
+<path d="M 705 150 V 186" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="20" y="436" width="40" height="22" rx="6" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="70" y="452" font-size="13">굵은 테두리 = 종료 상태. 종료 상태에서는 어떤 변경도 받지 않으며 서버가 409로 거절합니다.</text>
+</svg>

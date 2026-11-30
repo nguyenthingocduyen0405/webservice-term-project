@@ -8,7 +8,8 @@
     "demo": "node demo-setup.js",
     "record": "node record-demo.js",
     "docx": "node make-docx.js",
-    "html": "node make-html.js"
+    "html": "node make-html.js",
+    "diagrams": "node make-diagrams.js"
   },
   "devDependencies": {
     "playwright": "1.49.1"
