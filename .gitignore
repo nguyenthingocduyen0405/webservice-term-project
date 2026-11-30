@@ -3,3 +3,4 @@ node_modules/
 *.log
 frontend/dist/
 .DS_Store
+docs/evidence/demo-video/final-raw.webm

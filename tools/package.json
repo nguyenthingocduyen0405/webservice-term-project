@@ -9,7 +9,8 @@
     "record": "node record-demo.js",
     "docx": "node make-docx.js",
     "html": "node make-html.js",
-    "diagrams": "node make-diagrams.js"
+    "diagrams": "node make-diagrams.js",
+    "record:final": "node record-final.js"
   },
   "devDependencies": {
     "playwright": "1.49.1"
