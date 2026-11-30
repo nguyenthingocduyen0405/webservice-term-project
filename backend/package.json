@@ -1,0 +1,23 @@
+{
+  "name": "gachi-meokeullae-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "캠퍼스 맛집 모임 모집·참가 서비스 백엔드 (웹서비스설계 Term Project)",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:reset": "node db/reset.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": { "node": ">=20.19" },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "dotenv": "16.4.7",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.2",
+    "pg": "8.13.1",
+    "swagger-ui-express": "5.0.1"
+  }
+}

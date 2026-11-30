@@ -1,0 +1,17 @@
+# /etc/systemd/system/meetup-api.service
+# VM 이 재시작돼도 API 서버가 자동으로 다시 뜨도록 systemd 서비스로 등록합니다.
+[Unit]
+Description=Gachi Meokeullae API (Express)
+After=network.target postgresql.service
+Requires=postgresql.service
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/term-project/backend
+EnvironmentFile=/home/ubuntu/term-project/backend/.env
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,19 @@
+{
+  "name": "meetup-evidence-tools",
+  "private": true,
+  "type": "commonjs",
+  "description": "보고서용 화면 캡처 스크립트 (실제 Chrome을 Playwright로 구동)",
+  "scripts": {
+    "capture": "node capture.js",
+    "demo": "node demo-setup.js",
+    "record": "node record-demo.js",
+    "docx": "node make-docx.js",
+    "html": "node make-html.js"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  },
+  "dependencies": {
+    "docx": "^9.1.0"
+  }
+}

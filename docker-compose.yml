@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: meetup-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: meetup
+      POSTGRES_PASSWORD: meetup_pw
+      POSTGRES_DB: meetup
+      TZ: Asia/Seoul
+      PGTZ: Asia/Seoul
+    ports:
+      - "5432:5432"
+    volumes:
+      - meetup_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meetup -d meetup"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  meetup_pgdata:
