@@ -23,7 +23,9 @@ const DEMO_USERS = [
   { email: "admin@jbnu.ac.kr", name: "관리자", role: "ADMIN" },
 ];
 
-const hoursFromNow = (h) => new Date(Date.now() + h * 3600 * 1000);
+// 배포본은 채점 기간까지 모집 중인 모임이 남아 있도록 SEED_SHIFT_DAYS 만큼 모든 시각을 뒤로 미룹니다.
+const SHIFT_HOURS = Number(process.env.SEED_SHIFT_DAYS || 0) * 24;
+const hoursFromNow = (h) => new Date(Date.now() + (h + SHIFT_HOURS) * 3600 * 1000);
 
 async function main() {
   console.log("[reset] 스키마 적용 중...");

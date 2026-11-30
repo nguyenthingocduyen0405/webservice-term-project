@@ -148,6 +148,7 @@ npm run build            # dist/ 생성
 | `TOKEN_TTL` | 토큰 유효 시간(초). 기본 3600 |
 | `CORS_ORIGIN` | 허용할 프론트엔드 출처. 쉼표로 여러 개 |
 | `SEED_PASSWORD` | 예시 계정 비밀번호 (db:reset 전용) |
+| `SEED_SHIFT_DAYS` | 예시 모임의 모임·마감 시각을 N일 뒤로 미룸 (기본 0, 배포본 40)
 | `FAULT_INJECT` | **테스트 전용.** `approve_after_update` 로 두면 승인 저장 직후 강제 실패 |
 
 ### frontend/.env
@@ -229,7 +230,7 @@ git clone https://github.com/nguyenthingocduyen0405/webservice-term-project.git 
 
 # backend/.env 작성 (backend/.env.example 참고: DATABASE_URL, JWT_SECRET, NODE_ENV=production)
 cd ~/term-project/backend && npm ci --omit=dev
-SEED_PASSWORD='<시연 계정 비밀번호>' npm run db:reset
+SEED_PASSWORD='<시연 계정 비밀번호>' SEED_SHIFT_DAYS=40 npm run db:reset   # 채점 기간에도 모집 중인 모임이 남도록
 cd ../frontend && npm ci && npm run build
 
 sudo cp ../deploy/nginx-meetup.conf /etc/nginx/sites-available/meetup
